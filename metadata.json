@@ -1,0 +1,5 @@
+{
+  "name": "FAQ Assistant",
+  "description": "A simple FAQ chatbot powered by Gemini to answer your questions instantly.",
+  "requestFramePermissions": []
+}
